@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бюро находок города</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-search"></i>
+                <h1>Бюро находок</h1>
+            </div>
+            <p class="tagline">Нашли что-то? Потеряли что-то? Мы поможем!</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="#items"><i class="fas fa-box-open"></i> Все находки</a></li>
+                <li><a href="#search"><i class="fas fa-search"></i> Поиск</a></li>
+                <li><a href="#contact"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="search-section" id="search">
+            <h2><i class="fas fa-search"></i> Поиск пропавших вещей</h2>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Введите название предмета, описание или место...">
+                <button id="searchBtn"><i class="fas fa-search"></i> Найти</button>
+                <button id="resetBtn"><i class="fas fa-redo"></i> Сбросить</button>
+            </div>
+            
+            <div class="filters">
+                <select id="categoryFilter">
+                    <option value="">Все категории</option>
+                    <option value="Документы">Документы</option>
+                    <option value="Электроника">Электроника</option>
+                    <option value="Ключи">Ключи</option>
+                    <option value="Одежда">Одежда</option>
+                    <option value="Аксессуары">Аксессуары</option>
+                    <option value="Другое">Другое</option>
+                </select>
+                
+                <select id="statusFilter">
+                    <option value="">Все статусы</option>
+                    <option value="found">Найдено</option>
+                    <option value="returned">Возвращено</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <i class="fas fa-box-open"></i>
+                <h3>Всего находок</h3>
+                <p id="totalItems">0</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>Ожидают возврата</h3>
+                <p id="awaitingReturn">0</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-handshake"></i>
+                <h3>Возвращено</h3>
+                <p id="returnedItems">0</p>
+            </div>
+        </section>
+
+        <section class="items-section" id="items">
+            <h2><i class="fas fa-box-open"></i> Последние находки</h2>
+            <div id="itemsContainer">
+                <!-- Здесь автоматически появятся данные из CSV -->
+                <p class="loading">Загрузка данных...</p>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <h2><i class="fas fa-phone-alt"></i> Контакты</h2>
+            <div class="contact-info">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Адрес</h3>
+                    <p>ул. Центральная, д. 10, офис 25</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Телефон</h3>
+                    <p>+7 (495) 123-45-67</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Часы работы</h3>
+                    <p>Пн-Пт: 9:00 - 18:00</p>
+                    <p>Сб: 10:00 - 15:00</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>info@buro-nahodok.ru</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2><i class="fas fa-info-circle"></i> Как вернуть свою вещь?</h2>
+            <ol class="instructions">
+                <li><strong>Найдите свою вещь</strong> в списке ниже или воспользуйтесь поиском</li>
+                <li><strong>Запомните ID предмета</strong> или его описание</li>
+                <li><strong>Свяжитесь с нами</strong> по телефону или придите в офис</li>
+                <li><strong>Предъявите документы</strong>, удостоверяющие личность</li>
+                <li><strong>Опишите детали</strong> предмета для подтверждения права собственности</li>
+                <li><strong>Получите свою вещь</strong> бесплатно!</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 Бюро находок города. Все права защищены.</p>
+            <p>Сайт обновляется ежедневно. Данные берутся из официальной базы.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
